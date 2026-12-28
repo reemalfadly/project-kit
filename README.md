@@ -20,7 +20,7 @@
 
 **1.** افتح تبويب Code، واختر مجلد جديد لمشروعك، والصق هالجملة، ووافق لما يطلب الإذن:
 
-> ثبّت لي هذا البلقن: https://github.com/reemalfadly/project-kit
+> ركّب لي بلقن «عدّة مشروعك» بنفسك، نفّذ هالأمرين: claude plugin marketplace add reemalfadly/project-kit وبعده claude plugin install project-kit@project-kit، وإذا أمر claude مو موجود على جهازي، شغّلهم بملف برنامج Claude Code اللي شغّال الحين
 
 **2.** افتح محادثة جديدة بنفس المجلد، واكتب: **ابدأ العدّة**
 
@@ -47,6 +47,8 @@
 <div dir="rtl" align="right">
 
 **3.** افتح محادثة جديدة بنفس المجلد، واكتب: **ابدأ العدّة**
+
+ما اشتغل تلقائي؟ الأمرين هذول هم نفس الخطوتين، اكتبهم بشاشة الأوامر: `claude plugin marketplace add reemalfadly/project-kit` وبعده `claude plugin install project-kit@project-kit`
 
 ## شنو يصير بعدها
 
