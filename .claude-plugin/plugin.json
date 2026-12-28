@@ -1,0 +1,22 @@
+{
+  "name": "project-kit",
+  "version": "1.0.0",
+  "description": "عدّة مشروعك من iconReem: 5 أدراج و30 خطوة لصاحب المشروع الصغير، من التسعير إلى الرد على العملاء وترتيب اليوم. يسألك 4 أسئلة ثم يمشي معك خطوة بخطوة. Arabic business kit for Claude Code: 4 questions, then 30 guided steps.",
+  "author": {
+    "name": "iconReem",
+    "url": "https://iconreem.com"
+  },
+  "homepage": "https://reemalfadly.github.io/project-kit/",
+  "repository": "https://github.com/reemalfadly/project-kit",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "arabic",
+    "small-business",
+    "pricing",
+    "customer-replies",
+    "content",
+    "rtl",
+    "عربي",
+    "مشاريع"
+  ]
+}

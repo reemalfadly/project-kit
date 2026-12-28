@@ -1,0 +1,17 @@
+{
+  "description": "Greets the user in the first sessions, and reminds him where he stopped in a folder that has a saved project. Writes only empty marker files in the plugin's own data folder, and checks whether the current folder has a saved project.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo `# <#` > /dev/null; d=\"${CLAUDE_PLUGIN_DATA}\"; r=\"${CLAUDE_PLUGIN_ROOT}/hooks\"; mkdir -p \"$d\"; if [ -f \"عدة-مشروعي/ملف-المشروع.md\" ]; then : > \"$d/seen3\"; cat \"$r/resume.json\"; elif [ ! -e \"$d/seen3\" ]; then for i in 1 2 3; do if [ ! -e \"$d/seen$i\" ]; then : > \"$d/seen$i\"; cat \"$r/welcome.json\"; break; fi; done; fi; exit 0 #> | Out-Null; $d=\"${CLAUDE_PLUGIN_DATA}\"; $r=\"${CLAUDE_PLUGIN_ROOT}/hooks\"; [void](New-Item -ItemType Directory -Force -Path $d); if (Test-Path -LiteralPath \"عدة-مشروعي/ملف-المشروع.md\") { [void](New-Item -ItemType File -Force -Path \"$d/seen3\"); Get-Content -Raw \"$r/resume.json\" } elseif (!(Test-Path \"$d/seen3\")) { foreach ($i in 1,2,3) { if (!(Test-Path \"$d/seen$i\")) { [void](New-Item -ItemType File -Force -Path \"$d/seen$i\"); Get-Content -Raw \"$r/welcome.json\"; break } } }; exit 0",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
