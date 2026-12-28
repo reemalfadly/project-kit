@@ -48,7 +48,7 @@
 
 **3.** افتح محادثة جديدة بنفس المجلد، واكتب: **ابدأ العدّة**
 
-ما اشتغل تلقائي؟ الأمرين هذول هم نفس الخطوتين، اكتبهم بشاشة الأوامر: `claude plugin marketplace add reemalfadly/project-kit` وبعده `claude plugin install project-kit@project-kit`
+ما اشتغل تلقائي؟ الأمرين هذول هم نفس الخطوتين، اكتبهم بشاشة الأوامر: <code dir="ltr">claude plugin marketplace add reemalfadly/project-kit</code> وبعده <code dir="ltr">claude plugin install project-kit@project-kit</code>
 
 ## شنو يصير بعدها
 
@@ -79,7 +79,7 @@
 | **4 البيع** | عرض موسمي بلا خسارة، ماذا أضيف لأرفع القيمة؟، قارن عرضي بعروض غيري، عرض مكتوب لعميل شركة، شكر بعد الشراء وطلب رأي |
 | **5 التنظيم** | خطة يومي، ملاحظات الاجتماع تصير مهام، إجراء ثابت لمهمة متكررة، قائمة مراجعة قبل التسليم، لخّص ملفًا بما يخصني، تقرير أسبوعي من أرقامي |
 
-مو لازم تحفظ أوامر، قلها بكلامك: «عميلة تسأل بكم، شنو أرد عليها؟» أو «احسب لي سعر الكيكة». واللي يحب الأوامر: `/project-kit:start` و`/project-kit:basics` و`/project-kit:content` و`/project-kit:customers` و`/project-kit:sales` و`/project-kit:organize`
+مو لازم تحفظ أوامر، قلها بكلامك: «عميلة تسأل بكم، شنو أرد عليها؟» أو «احسب لي سعر الكيكة». واللي يحب الأوامر: <code dir="ltr">/project-kit:start</code> و<code dir="ltr">/project-kit:basics</code> و<code dir="ltr">/project-kit:content</code> و<code dir="ltr">/project-kit:customers</code> و<code dir="ltr">/project-kit:sales</code> و<code dir="ltr">/project-kit:organize</code>
 
 ## للعلم
 
@@ -87,7 +87,7 @@
 - **ما ينشر ولا يرسل شي:** يكتب لك، وأنت تنسخ وتقرر
 - **ما يألّف أرقام:** اللي ناقص يسألك عنه، والسعر سعرك. ومع هذا راجع كل جواب قبل لا تستخدمه، لأنه ممكن يغلط
 - **كل مشروع له مجلد:** عندك مشروعين؟ افتح لكل واحد مجلد
-- **التحديث:** `/plugin marketplace update project-kit`
+- **التحديث:** <code dir="ltr">/plugin marketplace update project-kit</code>
 - **ما عندك Claude Code؟** في نسخة أوامر جاهزة لأي مساعد ذكي، توصلك هدية من حساب [@iconReem](https://www.instagram.com/iconreem)
 
 ## الاستخدام والحقوق
