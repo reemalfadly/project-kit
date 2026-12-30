@@ -2,7 +2,7 @@
 
 # عدّة مشروعك
 
-بلقن عربي لـ Claude Code لأصحاب المشاريع الصغيرة. يسألك 4 أسئلة عن مشروعك، ويشرح لك 5 أدراج، ويمشي معاك 30 خطوة، من تسعير شغلك لين ترتيب يومك.
+بلقن عربي لـ Claude لأصحاب المشاريع الصغيرة. يسألك 4 أسئلة عن مشروعك، ويشرح لك 5 أدراج، ويمشي معاك 30 خطوة، من تسعير شغلك لين ترتيب يومك.
 
 </div>
 
@@ -14,41 +14,30 @@
 
 ## التركيب
 
-تحتاج [Claude Code](https://claude.com/claude-code) على جهازك، واشتراك Claude يشمله.
+### لغير المبرمجين: بالأزرار من تطبيق Claude أو claude.ai
 
-### عندك تطبيق Claude على الكمبيوتر؟ هذا الأسهل
+1. افتح **Plugins** من القائمة، وإذا ما لقيتها فافتح **Customize** وبعدين **Plugins**
+2. اضغط **Add** وبعدين **Add marketplace**، واكتب: <code dir="ltr">reemalfadly/project-kit</code>
+3. يطلع لك **project-kit**، اضغط **Install**
+4. شغّل **Sync automatically** مرة وحدة، عشان يوصلك كل تطوير من نفسه
+5. ارجع للمحادثة، واكتب: **ابدأ العدّة**
 
-**1.** افتح تبويب Code، واختر مجلد جديد لمشروعك، والصق هالجملة، ووافق لما يطلب الإذن:
-
-> ركّب لي بلقن «عدّة مشروعك» بنفسك، نفّذ هالأمرين: claude plugin marketplace add reemalfadly/project-kit وبعده claude plugin install project-kit@project-kit، وإذا أمر claude مو موجود على جهازي، شغّلهم بملف برنامج Claude Code اللي شغّال الحين
-
-**2.** افتح محادثة جديدة بنفس المجلد، واكتب: **ابدأ العدّة**
-
-### تستخدم Claude Code من شاشة الأوامر؟
-
-**1.** افتح Claude Code بمجلد جديد لمشروعك، واكتب هالسطر:
+### للمبرمجين: Claude Code
 
 </div>
 
 ```
 /plugin marketplace add reemalfadly/project-kit
-```
-
-<div dir="rtl" align="right">
-
-**2.** وبعده هالسطر:
-
-</div>
-
-```
 /plugin install project-kit@project-kit
 ```
 
 <div dir="rtl" align="right">
 
-**3.** افتح محادثة جديدة بنفس المجلد، واكتب: **ابدأ العدّة**
+إذا طلب منك، اكتب <code dir="ltr">/reload-plugins</code>. وللتحديث التلقائي: <code dir="ltr">/plugin</code> ثم Marketplaces ثم project-kit ثم Enable auto-update. وبعدها اكتب: **ابدأ العدّة**
 
-ما اشتغل تلقائي؟ الأمرين هذول هم نفس الخطوتين، اكتبهم بشاشة الأوامر: <code dir="ltr">claude plugin marketplace add reemalfadly/project-kit</code> وبعده <code dir="ltr">claude plugin install project-kit@project-kit</code>
+### ما عندك Claude؟
+
+مجهز لك «عدّة مشروعك» برومبتات، انسخها والصقها بأي مساعد ذكي مجاني: [خذ البرومبتات](https://iconreem.com/project-kit)
 
 ## شنو يصير بعدها
 
@@ -87,17 +76,16 @@
 - **ما ينشر ولا يرسل شي:** يكتب لك، وأنت تنسخ وتقرر
 - **ما يألّف أرقام:** اللي ناقص يسألك عنه، والسعر سعرك. ومع هذا راجع كل جواب قبل لا تستخدمه، لأنه ممكن يغلط
 - **كل مشروع له مجلد:** عندك مشروعين؟ افتح لكل واحد مجلد
-- **التحديث:** <code dir="ltr">/plugin marketplace update project-kit</code>
-- **ما عندك Claude Code؟** في نسخة أوامر جاهزة لأي مساعد ذكي، توصلك هدية من حساب [@iconReem](https://www.instagram.com/iconreem)
+- **التحديث:** شغّل التحديث التلقائي وقت التركيب، ويوصلك كل تطوير
 
 ## الاستخدام والحقوق
 
 استخدمه لمشروعك مثل ما تبي، حتى التجاري، واللي يطلع لك منه ملكك. بيعه أو إعادة رفعه باسم ثاني مو مسموح. التفاصيل في [LICENSE](LICENSE).
 
-من م. ريم الفضلي، [@iconReem](https://www.instagram.com/iconreem)
+من [@iconReem](https://www.instagram.com/iconreem)
 
 </div>
 
 ---
 
-**In English:** an Arabic plugin for Claude Code that helps small-business owners price their work, plan content, answer customers, build offers and organise the week. It asks 4 questions, explains its 5 drawers, then guides the user through 30 steps, one at a time. Everything is saved in a local folder. It never posts or sends anything.
+**In English:** an Arabic plugin for Claude that helps small-business owners price their work, plan content, answer customers, build offers and organise the week. It asks 4 questions, explains its 5 drawers, then guides the user through 30 steps, one at a time. Everything is saved in a local folder. It never posts or sends anything.

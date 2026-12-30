@@ -10,8 +10,7 @@
     {
       "name": "project-kit",
       "source": "./",
-      "description": "عدّة مشروعك من iconReem: 5 أدراج و30 خطوة لصاحب المشروع الصغير، من التسعير إلى الرد على العملاء وترتيب اليوم. يسألك 4 أسئلة ثم يمشي معك خطوة بخطوة. Arabic business kit for Claude Code: 4 questions, then 30 guided steps.",
-      "version": "1.0.0"
+      "description": "عدّة مشروعك من iconReem: 5 أدراج و30 خطوة لصاحب المشروع الصغير، من التسعير إلى الرد على العملاء وترتيب اليوم. يسألك 4 أسئلة ثم يمشي معك خطوة بخطوة. Arabic business kit for Claude: 4 questions, then 30 guided steps."
     }
   ]
 }

@@ -219,6 +219,7 @@ footer a{color:var(--navy);font-weight:700;display:flex;align-items:center;min-h
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
+
 /* البلقن */
 .film .btn{display:none}
 .vid{max-width:none}.vid video{aspect-ratio:16/9}
@@ -243,6 +244,14 @@ footer a{color:var(--navy);font-weight:700;display:flex;align-items:center;min-h
 .shots b{display:block;font-size:24px;line-height:1.4;margin-top:22px}.shots span{display:block;font-size:18px;line-height:1.6;color:var(--mut)}
 .shots .note{font-size:16px;margin-top:26px;color:var(--mut)}
 .faq{padding-top:72px}
+.box{margin-top:26px;max-width:900px}
+.box .who{font-size:28px;line-height:1.4;margin:0;color:var(--navy)}
+.app ol.st{margin-top:18px;gap:18px}
+.install .app ol.st>li{padding-inline-start:48px;color:var(--navy);font-size:19px;line-height:1.55}
+.install .app ol.st>li::before{font-size:36px;top:-8px}
+.app .after{margin-top:18px}
+.box.dev{background:none;border:2px solid var(--navy)}
+.box.free{background:var(--navy);color:var(--paper)}.box.free .who{color:var(--paper)}.install .box.free p{color:var(--soft);margin:8px 0 18px}
 @media(max-width:979px){.stick{background:var(--navy)}}
 @media(max-width:699px){.install .cmds{margin-inline-start:-70px;margin-top:22px}.app .cmds{margin-inline-start:0}.cmd{grid-template-columns:minmax(0,1fr);padding:14px}.cmd code{font-size:15px}.cmd button{width:100%}}
 @media(min-width:980px){

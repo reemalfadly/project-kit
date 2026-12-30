@@ -41,7 +41,7 @@ function chest(el, tag, max) {
       f(W - .7, H, at(0, y, z + .16), "fr", `<div class="hot"></div><b>${s[0]}</b><b class="ink">${s[0]}</b><u></u>`) + "</div>" +
       (i < 4 ? f(W - .7, H * 2.1, at(0, y + H / 2 + H * 1.05, z + .19), "shade") : "");
   }).join("");
-  if (tag) h += f(13.5, 5.1, at(innerWidth < 980 ? 5.2 : 8.8, Y0 - 2.8, z + 1.3, " rotateY(-8deg) rotateZ(7deg)"), "tagc", "<b>هدية 2027</b><span>من م.ريم الفضلي</span>");
+  if (tag) h += f(13.5, 3.8, at(innerWidth < 980 ? 5.2 : 8.8, Y0 - 2.8, z + 1.3, " rotateY(-8deg) rotateZ(7deg)"), "tagc", "<b>هدية 2027</b>", "display:flex;flex-direction:column;justify-content:center;padding-top:0");
   el.innerHTML = `<div class="ch">${h}</div>`;
   const root = el.firstChild, dr = [...el.querySelectorAll(".dr")], sh = [...el.querySelectorAll(".shade")], was = [];
   const parts = dr.map((d) => ({ in: [...d.children].filter((c) => !c.classList.contains("fr")), hot: d.querySelector(".hot"), ink: d.querySelector(".ink") }));
